@@ -1,0 +1,23 @@
+langchain-core>=1.0
+langchain-community>=0.4
+langchain-text-splitters>=1.0
+langchain-chroma>=1.0
+langchain-ollama>=1.0
+langchain-openai>=1.0
+chromadb>=1.0
+pypdf>=5.0
+python-docx>=1.1
+streamlit>=1.40
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.9
+seaborn>=0.13
+nbformat>=5.10
+nbconvert>=7.16
+ipykernel>=6.29
+fpdf2>=2.8
+
+# Optional: only needed if RAG_EMBEDDING_MODEL is set to a model other than
+# all-MiniLM-L6-v2 (which runs through ONNX Runtime, bundled with chromadb).
+# langchain-huggingface>=1.0
+# sentence-transformers>=3.0

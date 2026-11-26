@@ -1,0 +1,9 @@
+[server]
+# The file watcher walks every imported module on each rerun; with transformers
+# installed this triggers heavy lazy imports (and torchvision errors) and slowed
+# every page load by tens of seconds. Restart the app to pick up code changes.
+fileWatcherType = "none"
+headless = true
+
+[browser]
+gatherUsageStats = false

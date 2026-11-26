@@ -1,0 +1,11 @@
+column_name,data_type,sample_value_1,sample_value_2,sample_value_3,nullable,unique_values,range_or_categories,origin,description
+doc_id,categorical (string),DOC002,DOC034,DOC013,No,50,DOC001 - DOC050,Original,Identifier of the source document the chunk was taken from (DOC001-DOC050). Several chunks share one doc_id.
+doc_type,categorical (string),TXT,TXT,HTML,No,5,HTML / Markdown / PDF / TXT / Word,Original,"File format of the source document: PDF, Word, TXT, Markdown or HTML. Decides which loader parses the file. Note: in this dataset one doc_id can appear with different doc_types."
+chunk_id,categorical (string),CHK00001,CHK00002,CHK00003,No,500,CHK00001 - CHK00500,Original,Unique identifier of the text chunk (CHK00001-CHK00500). Primary key of the dataset; each chunk is stored as one vector in the vector database.
+word_count,integer,457,302,52,No,302,50 - 499,Original,"Number of words in the chunk (50-499). Measures chunk size, which controls how much context each retrieved passage gives the LLM."
+retrieval_score,float,0.5962,0.7397,0.7735,No,478,0.5008 - 0.9989,Original,Similarity score (0.50-1.00) between the user's query embedding and the chunk embedding when the chunk was retrieved. Higher means more relevant.
+query_type,categorical (string),analytical,factual,comparative,No,5,analytical / comparative / factual / procedural / summarization,Original,"Category of the user question that retrieved the chunk: factual, analytical, comparative, procedural or summarization."
+answer_quality_score,float,0.942,0.976,0.66,No,289,0.6 - 1.0,Original,Quality rating (0.60-1.00) of the answer the LLM generated from the retrieved context. Higher means more correct and complete.
+chunk_size_band,categorical (string),long (>300),long (>300),short (<150),No,3,long (>300) / medium (150-300) / short (<150),Derived,"Derived: word_count grouped into short (<150), medium (150-300) and long (>300) for EDA."
+retrieval_band,categorical (string),low (<0.70),medium (0.70-0.85),medium (0.70-0.85),No,3,high (>0.85) / low (<0.70) / medium (0.70-0.85),Derived,"Derived: retrieval_score grouped into low (<0.70), medium (0.70-0.85) and high (>0.85)."
+high_quality_answer,boolean,True,True,False,No,2,False / True,Derived,"Derived: True when answer_quality_score >= 0.80, used as a binary success flag."

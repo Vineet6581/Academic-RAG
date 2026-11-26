@@ -1,0 +1,42 @@
+{
+  "rows_in": 500,
+  "columns_in": [
+    "doc_id",
+    "doc_type",
+    "chunk_id",
+    "word_count",
+    "retrieval_score",
+    "query_type",
+    "answer_quality_score"
+  ],
+  "missing_values": {
+    "doc_id": 0,
+    "doc_type": 0,
+    "chunk_id": 0,
+    "word_count": 0,
+    "retrieval_score": 0,
+    "query_type": 0,
+    "answer_quality_score": 0
+  },
+  "duplicate_rows": 0,
+  "duplicate_chunk_ids": 0,
+  "invalid_rows_removed": 0,
+  "doc_ids_with_multiple_doc_types": 50,
+  "doc_ids_total": 50,
+  "outliers_word_count": 0,
+  "outliers_retrieval_score": 0,
+  "outliers_answer_quality_score": 0,
+  "rows_out": 500,
+  "columns_out": [
+    "doc_id",
+    "doc_type",
+    "chunk_id",
+    "word_count",
+    "retrieval_score",
+    "query_type",
+    "answer_quality_score",
+    "chunk_size_band",
+    "retrieval_band",
+    "high_quality_answer"
+  ]
+}

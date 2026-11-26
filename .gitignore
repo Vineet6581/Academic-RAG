@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+chroma_db/
+.ipynb_checkpoints/
+~$*.docx
+_private_do_not_upload/
+chroma_corpus_only/
